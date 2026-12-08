@@ -33,6 +33,8 @@ try {
   if (offset !== payload.length) {
     throw new Error('The RJ Developments package has an unexpected size.');
   }
+  const homepage = await readFile(join(root, 'rj-updates', 'index.html'));
+  await writeFile(join(stage, 'index.html'), homepage);
   await rm(output, { recursive: true, force: true });
   await rename(stage, output);
   console.log(`Prepared ${manifest.files.length} RJ Developments site files.`);
