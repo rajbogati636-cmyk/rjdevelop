@@ -1,0 +1,1369 @@
+{
+  "sha256": "d87d3358f2c07e15859eeda2bde7d134f76960358152942481cf9e3885dda918",
+  "parts": [
+    "part-01.bin",
+    "part-02.bin",
+    "part-03.bin",
+    "part-04.bin",
+    "part-05.bin",
+    "part-06.bin"
+  ],
+  "files": [
+    {
+      "path": "3-weighbridge-avenue-wyndham-vale-vic-3024/index.html",
+      "size": 8272
+    },
+    {
+      "path": "96-stanhope-road-tarneit-vic-3029/index.html",
+      "size": 7147
+    },
+    {
+      "path": "about-us/index.html",
+      "size": 12478
+    },
+    {
+      "path": "assets/banner2-home-bottom.jpg.webp",
+      "size": 75902
+    },
+    {
+      "path": "assets/banner3a.jpg.webp",
+      "size": 57052
+    },
+    {
+      "path": "assets/home-banner1a.jpg.webp",
+      "size": 49750
+    },
+    {
+      "path": "assets/home-banner2a.jpg.webp",
+      "size": 56930
+    },
+    {
+      "path": "assets/home-banners3b.jpg.webp",
+      "size": 50348
+    },
+    {
+      "path": "assets/home-construction.jpg.webp",
+      "size": 66458
+    },
+    {
+      "path": "assets/logo-rj-devlopmen.png",
+      "size": 19672
+    },
+    {
+      "path": "assets/pic-personalised-service.png.webp",
+      "size": 10252
+    },
+    {
+      "path": "assets/rj/2020/08/about-pic.jpg.webp",
+      "size": 39018
+    },
+    {
+      "path": "assets/rj/2020/08/architect-firm-02.jpg.webp",
+      "size": 120726
+    },
+    {
+      "path": "assets/rj/2020/08/architect-firm-15.jpg.webp",
+      "size": 145310
+    },
+    {
+      "path": "assets/rj/2020/08/architecture-firm-02.png",
+      "size": 222
+    },
+    {
+      "path": "assets/rj/2020/08/architecture-firm-03.png",
+      "size": 763
+    },
+    {
+      "path": "assets/rj/2020/08/architecture-firm-04.png",
+      "size": 371
+    },
+    {
+      "path": "assets/rj/2020/08/architecture-firm-07.png",
+      "size": 747
+    },
+    {
+      "path": "assets/rj/2020/08/architecture-firm-09.png",
+      "size": 431
+    },
+    {
+      "path": "assets/rj/2020/08/banner-600x800-1b-1.jpg.webp",
+      "size": 39816
+    },
+    {
+      "path": "assets/rj/2020/08/banner-600x800-2-1.jpg.webp",
+      "size": 49528
+    },
+    {
+      "path": "assets/rj/2020/08/conference_image_25.jpg.webp",
+      "size": 102124
+    },
+    {
+      "path": "assets/rj/2020/08/gallery-3weighbridge.jpg.webp",
+      "size": 111080
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0000_Layer-19-1.jpg.webp",
+      "size": 124124
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0001_Layer-17.jpg.webp",
+      "size": 23522
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0002_Layer-16.jpg.webp",
+      "size": 49882
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0003_Layer-15.jpg.webp",
+      "size": 52412
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0004_Layer-14.jpg.webp",
+      "size": 32020
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0005_Layer-13.jpg.webp",
+      "size": 43296
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0006_Layer-12.jpg.webp",
+      "size": 43962
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0007_Layer-11.jpg.webp",
+      "size": 82910
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0008_Layer-10.jpg.webp",
+      "size": 58442
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0009_Layer-9.jpg.webp",
+      "size": 65562
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0010_Layer-8.jpg.webp",
+      "size": 39624
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0011_Layer-7.jpg.webp",
+      "size": 67612
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0012_Layer-6.jpg.webp",
+      "size": 35268
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0013_Layer-5.jpg.webp",
+      "size": 59164
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0014_Layer-3.jpg.webp",
+      "size": 44580
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0015_Layer-18.jpg.webp",
+      "size": 43482
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0016_Layer-4.jpg.webp",
+      "size": 57514
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0017_Layer-2.jpg.webp",
+      "size": 50864
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0018_Layer-1-1.jpg.webp",
+      "size": 97598
+    },
+    {
+      "path": "assets/rj/2020/08/gallery1_0018_Layer-1.jpg.webp",
+      "size": 97598
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0000_Layer-38.jpg.webp",
+      "size": 110998
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0001_Layer-37.jpg.webp",
+      "size": 99290
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0002_Layer-36.jpg.webp",
+      "size": 93762
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0003_Layer-35.jpg.webp",
+      "size": 96796
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0004_Layer-34.jpg.webp",
+      "size": 20932
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0005_Layer-33.jpg.webp",
+      "size": 146800
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0006_Layer-32.jpg.webp",
+      "size": 98582
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0007_Layer-31.jpg.webp",
+      "size": 98480
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0008_Layer-30.jpg.webp",
+      "size": 105018
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0009_Layer-29.jpg.webp",
+      "size": 98308
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0010_Layer-28.jpg.webp",
+      "size": 42444
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0011_Layer-27.jpg.webp",
+      "size": 37696
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0012_Layer-26.jpg.webp",
+      "size": 32540
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0013_Layer-25.jpg.webp",
+      "size": 36904
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0014_Layer-24.jpg.webp",
+      "size": 54670
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0015_Layer-23.jpg.webp",
+      "size": 66586
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0016_Layer-22.jpg.webp",
+      "size": 53350
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0017_Layer-21.jpg.webp",
+      "size": 46758
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0018_Layer-20.jpg.webp",
+      "size": 42670
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0019_Layer-19.jpg.webp",
+      "size": 49606
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0020_Layer-18.jpg.webp",
+      "size": 54014
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0021_Layer-17.jpg.webp",
+      "size": 60904
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0022_Layer-16.jpg.webp",
+      "size": 54810
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0023_Layer-15.jpg.webp",
+      "size": 52860
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0024_Layer-14.jpg.webp",
+      "size": 60860
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0025_Layer-13.jpg.webp",
+      "size": 17632
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0026_Layer-12.jpg.webp",
+      "size": 37806
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0027_Layer-11.jpg.webp",
+      "size": 39970
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0028_Layer-10.jpg.webp",
+      "size": 21644
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0029_Layer-9.jpg.webp",
+      "size": 41542
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0030_Layer-8.jpg.webp",
+      "size": 35478
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0031_Layer-7.jpg.webp",
+      "size": 51994
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0032_Layer-6.jpg.webp",
+      "size": 64974
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0033_Layer-5.jpg.webp",
+      "size": 64700
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0034_Layer-4.jpg.webp",
+      "size": 17400
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0035_Layer-3.jpg.webp",
+      "size": 21344
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0036_Layer-2.jpg.webp",
+      "size": 34120
+    },
+    {
+      "path": "assets/rj/2020/08/rj_home_0037_Layer-1.jpg.webp",
+      "size": 33296
+    },
+    {
+      "path": "assets/rj/2020/09/bulk-head.jpg.webp",
+      "size": 41594
+    },
+    {
+      "path": "assets/rj/2020/09/designer-painted-wall.jpg.webp",
+      "size": 55842
+    },
+    {
+      "path": "assets/rj/2020/09/designer-painted-wall2.jpg.webp",
+      "size": 25554
+    },
+    {
+      "path": "assets/rj/2020/09/designer-walk-in-rob-3.jpg.webp",
+      "size": 36620
+    },
+    {
+      "path": "assets/rj/2020/09/icons-home-1.png",
+      "size": 3141
+    },
+    {
+      "path": "assets/rj/2020/09/image10-1.jpg.webp",
+      "size": 56490
+    },
+    {
+      "path": "assets/rj/2020/09/image10.jpg.webp",
+      "size": 157396
+    },
+    {
+      "path": "assets/rj/2020/09/image11.jpg.webp",
+      "size": 68906
+    },
+    {
+      "path": "assets/rj/2020/09/image12.jpg.webp",
+      "size": 61102
+    },
+    {
+      "path": "assets/rj/2020/09/image13-1.jpg.webp",
+      "size": 117394
+    },
+    {
+      "path": "assets/rj/2020/09/image13.jpg.webp",
+      "size": 46452
+    },
+    {
+      "path": "assets/rj/2020/09/image14.jpg.webp",
+      "size": 173368
+    },
+    {
+      "path": "assets/rj/2020/09/image2-1.jpg.webp",
+      "size": 26528
+    },
+    {
+      "path": "assets/rj/2020/09/image2.jpg.webp",
+      "size": 37876
+    },
+    {
+      "path": "assets/rj/2020/09/image3-1.jpg.webp",
+      "size": 88226
+    },
+    {
+      "path": "assets/rj/2020/09/image3.jpg.webp",
+      "size": 45778
+    },
+    {
+      "path": "assets/rj/2020/09/image4-3.jpg.webp",
+      "size": 56782
+    },
+    {
+      "path": "assets/rj/2020/09/image4.jpg.webp",
+      "size": 35932
+    },
+    {
+      "path": "assets/rj/2020/09/image5-1.jpg.webp",
+      "size": 36720
+    },
+    {
+      "path": "assets/rj/2020/09/image5.jpg.webp",
+      "size": 44168
+    },
+    {
+      "path": "assets/rj/2020/09/image6-1.jpg.webp",
+      "size": 89184
+    },
+    {
+      "path": "assets/rj/2020/09/image6.jpg.webp",
+      "size": 32684
+    },
+    {
+      "path": "assets/rj/2020/09/image7.jpg.webp",
+      "size": 70852
+    },
+    {
+      "path": "assets/rj/2020/09/image8-1.jpg.webp",
+      "size": 21096
+    },
+    {
+      "path": "assets/rj/2020/09/image8.jpg.webp",
+      "size": 75222
+    },
+    {
+      "path": "assets/rj/2020/09/image9-1.jpg.webp",
+      "size": 45426
+    },
+    {
+      "path": "assets/rj/2020/09/image9.jpg.webp",
+      "size": 26668
+    },
+    {
+      "path": "assets/rj/2020/09/img-bulk-head.jpg",
+      "size": 19904
+    },
+    {
+      "path": "assets/rj/2020/09/main-1.jpg.webp",
+      "size": 110956
+    },
+    {
+      "path": "assets/rj/2020/09/spice-racks-in-wardrobes-kitchen.jpg.webp",
+      "size": 41094
+    },
+    {
+      "path": "assets/rj/2020/09/walk-in-rob-1.jpg.webp",
+      "size": 44920
+    },
+    {
+      "path": "assets/rj/2020/09/walk-in-rob-2.jpg.webp",
+      "size": 24494
+    },
+    {
+      "path": "assets/rj/2020/10/1.jpg.webp",
+      "size": 87526
+    },
+    {
+      "path": "assets/rj/2020/10/1.png.webp",
+      "size": 25468
+    },
+    {
+      "path": "assets/rj/2020/10/10.jpeg.webp",
+      "size": 49452
+    },
+    {
+      "path": "assets/rj/2020/10/10.png.webp",
+      "size": 88586
+    },
+    {
+      "path": "assets/rj/2020/10/11.jpeg.webp",
+      "size": 38950
+    },
+    {
+      "path": "assets/rj/2020/10/11.jpg.webp",
+      "size": 46718
+    },
+    {
+      "path": "assets/rj/2020/10/11.png.webp",
+      "size": 49634
+    },
+    {
+      "path": "assets/rj/2020/10/12.jpeg.webp",
+      "size": 40786
+    },
+    {
+      "path": "assets/rj/2020/10/12.jpg.webp",
+      "size": 67178
+    },
+    {
+      "path": "assets/rj/2020/10/12.png.webp",
+      "size": 109918
+    },
+    {
+      "path": "assets/rj/2020/10/13.jpeg.webp",
+      "size": 49822
+    },
+    {
+      "path": "assets/rj/2020/10/13.jpg.webp",
+      "size": 40348
+    },
+    {
+      "path": "assets/rj/2020/10/14.jpeg.webp",
+      "size": 27526
+    },
+    {
+      "path": "assets/rj/2020/10/14.png.webp",
+      "size": 153838
+    },
+    {
+      "path": "assets/rj/2020/10/15.jpeg.webp",
+      "size": 46958
+    },
+    {
+      "path": "assets/rj/2020/10/15.jpg.webp",
+      "size": 112096
+    },
+    {
+      "path": "assets/rj/2020/10/15.png.webp",
+      "size": 28652
+    },
+    {
+      "path": "assets/rj/2020/10/16.jpeg.webp",
+      "size": 23016
+    },
+    {
+      "path": "assets/rj/2020/10/16.jpg.webp",
+      "size": 51606
+    },
+    {
+      "path": "assets/rj/2020/10/17.jpeg.webp",
+      "size": 29912
+    },
+    {
+      "path": "assets/rj/2020/10/17.jpg.webp",
+      "size": 52670
+    },
+    {
+      "path": "assets/rj/2020/10/18.jpeg.webp",
+      "size": 39718
+    },
+    {
+      "path": "assets/rj/2020/10/18.jpg.webp",
+      "size": 127388
+    },
+    {
+      "path": "assets/rj/2020/10/18.png.webp",
+      "size": 12406
+    },
+    {
+      "path": "assets/rj/2020/10/19.jpeg.webp",
+      "size": 35902
+    },
+    {
+      "path": "assets/rj/2020/10/19.png.webp",
+      "size": 56690
+    },
+    {
+      "path": "assets/rj/2020/10/2.jpg.webp",
+      "size": 65916
+    },
+    {
+      "path": "assets/rj/2020/10/2.png.webp",
+      "size": 26592
+    },
+    {
+      "path": "assets/rj/2020/10/20.jpeg.webp",
+      "size": 28408
+    },
+    {
+      "path": "assets/rj/2020/10/20.png.webp",
+      "size": 35894
+    },
+    {
+      "path": "assets/rj/2020/10/21.png.webp",
+      "size": 22858
+    },
+    {
+      "path": "assets/rj/2020/10/22.jpeg.webp",
+      "size": 45430
+    },
+    {
+      "path": "assets/rj/2020/10/22.png.webp",
+      "size": 28240
+    },
+    {
+      "path": "assets/rj/2020/10/23.png.webp",
+      "size": 43954
+    },
+    {
+      "path": "assets/rj/2020/10/24.png.webp",
+      "size": 55870
+    },
+    {
+      "path": "assets/rj/2020/10/25.png.webp",
+      "size": 45022
+    },
+    {
+      "path": "assets/rj/2020/10/26.png.webp",
+      "size": 27418
+    },
+    {
+      "path": "assets/rj/2020/10/27.png.webp",
+      "size": 52532
+    },
+    {
+      "path": "assets/rj/2020/10/28.png.webp",
+      "size": 14916
+    },
+    {
+      "path": "assets/rj/2020/10/29.png.webp",
+      "size": 44576
+    },
+    {
+      "path": "assets/rj/2020/10/3-1.jpeg.webp",
+      "size": 143580
+    },
+    {
+      "path": "assets/rj/2020/10/3.jpeg.webp",
+      "size": 143580
+    },
+    {
+      "path": "assets/rj/2020/10/3.jpg.webp",
+      "size": 46398
+    },
+    {
+      "path": "assets/rj/2020/10/3.png.webp",
+      "size": 46042
+    },
+    {
+      "path": "assets/rj/2020/10/30.png.webp",
+      "size": 22390
+    },
+    {
+      "path": "assets/rj/2020/10/31.png.webp",
+      "size": 21834
+    },
+    {
+      "path": "assets/rj/2020/10/4-1.jpeg.webp",
+      "size": 160662
+    },
+    {
+      "path": "assets/rj/2020/10/4.jpg.webp",
+      "size": 64002
+    },
+    {
+      "path": "assets/rj/2020/10/5.jpeg.webp",
+      "size": 102086
+    },
+    {
+      "path": "assets/rj/2020/10/5.jpg.webp",
+      "size": 62316
+    },
+    {
+      "path": "assets/rj/2020/10/5.png.webp",
+      "size": 17722
+    },
+    {
+      "path": "assets/rj/2020/10/6.jpeg.webp",
+      "size": 37962
+    },
+    {
+      "path": "assets/rj/2020/10/6.jpg.webp",
+      "size": 40088
+    },
+    {
+      "path": "assets/rj/2020/10/6.png.webp",
+      "size": 45694
+    },
+    {
+      "path": "assets/rj/2020/10/7.jpeg.webp",
+      "size": 25742
+    },
+    {
+      "path": "assets/rj/2020/10/7.jpg.webp",
+      "size": 35322
+    },
+    {
+      "path": "assets/rj/2020/10/7.png.webp",
+      "size": 72114
+    },
+    {
+      "path": "assets/rj/2020/10/8-1.jpg.webp",
+      "size": 138466
+    },
+    {
+      "path": "assets/rj/2020/10/8.jpeg.webp",
+      "size": 25712
+    },
+    {
+      "path": "assets/rj/2020/10/8.jpg.webp",
+      "size": 138466
+    },
+    {
+      "path": "assets/rj/2020/10/8.png.webp",
+      "size": 45796
+    },
+    {
+      "path": "assets/rj/2020/10/9.jpeg.webp",
+      "size": 42650
+    },
+    {
+      "path": "assets/rj/2020/10/9.jpg.webp",
+      "size": 165468
+    },
+    {
+      "path": "assets/rj/2020/10/9.png.webp",
+      "size": 30018
+    },
+    {
+      "path": "assets/rj/2020/10/Untitled-11.png.webp",
+      "size": 27552
+    },
+    {
+      "path": "assets/rj/2020/10/bg-why2.jpg.webp",
+      "size": 75142
+    },
+    {
+      "path": "assets/rj/2020/10/gallery-home-con9.jpg.webp",
+      "size": 154062
+    },
+    {
+      "path": "assets/rj/2020/10/image10-1.jpg.webp",
+      "size": 59732
+    },
+    {
+      "path": "assets/rj/2020/11/01.jpeg.webp",
+      "size": 46876
+    },
+    {
+      "path": "assets/rj/2020/11/02.jpeg.webp",
+      "size": 97994
+    },
+    {
+      "path": "assets/rj/2020/11/03.jpeg.webp",
+      "size": 44024
+    },
+    {
+      "path": "assets/rj/2020/11/04.jpeg.webp",
+      "size": 41924
+    },
+    {
+      "path": "assets/rj/2020/11/05.jpeg.webp",
+      "size": 39492
+    },
+    {
+      "path": "assets/rj/2020/11/06.jpeg.webp",
+      "size": 93270
+    },
+    {
+      "path": "assets/rj/2020/11/07.jpeg.webp",
+      "size": 44920
+    },
+    {
+      "path": "assets/rj/2020/11/08.jpeg.webp",
+      "size": 82468
+    },
+    {
+      "path": "assets/rj/2020/11/09.jpeg.webp",
+      "size": 28670
+    },
+    {
+      "path": "assets/rj/2020/11/10.jpeg.webp",
+      "size": 75750
+    },
+    {
+      "path": "assets/rj/2020/11/11.jpeg.webp",
+      "size": 75088
+    },
+    {
+      "path": "assets/rj/2020/11/12.jpeg.webp",
+      "size": 55274
+    },
+    {
+      "path": "assets/rj/2020/11/13.jpeg.webp",
+      "size": 42054
+    },
+    {
+      "path": "assets/rj/2020/11/14.jpeg.webp",
+      "size": 39876
+    },
+    {
+      "path": "assets/rj/2020/11/15.jpeg.webp",
+      "size": 41094
+    },
+    {
+      "path": "assets/rj/2020/11/16.jpeg.webp",
+      "size": 41132
+    },
+    {
+      "path": "assets/rj/2020/11/17.jpeg.webp",
+      "size": 55842
+    },
+    {
+      "path": "assets/rj/2020/11/18.jpeg.webp",
+      "size": 35294
+    },
+    {
+      "path": "assets/rj/2020/11/19.jpeg.webp",
+      "size": 24494
+    },
+    {
+      "path": "assets/rj/2020/11/20.jpeg.webp",
+      "size": 45238
+    },
+    {
+      "path": "assets/rj/2020/11/21.jpeg.webp",
+      "size": 36620
+    },
+    {
+      "path": "assets/rj/2020/11/22.jpeg.webp",
+      "size": 46662
+    },
+    {
+      "path": "assets/rj/2020/11/23.jpeg.webp",
+      "size": 26906
+    },
+    {
+      "path": "assets/rj/2020/11/24.jpeg.webp",
+      "size": 25554
+    },
+    {
+      "path": "assets/rj/2020/11/dab.jpg.webp",
+      "size": 37068
+    },
+    {
+      "path": "assets/rj/2020/11/forest-245.jpg.webp",
+      "size": 170976
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0000_Layer-32.jpg.webp",
+      "size": 11576
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0001_Layer-31.jpg.webp",
+      "size": 14336
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0004_Layer-29.jpg.webp",
+      "size": 11524
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0005_Layer-27.jpg.webp",
+      "size": 14262
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0007_Layer-25.jpg.webp",
+      "size": 11064
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0008_Layer-24.jpg.webp",
+      "size": 18380
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0009_Layer-23.jpg.webp",
+      "size": 18054
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0011_Layer-21.jpg.webp",
+      "size": 25000
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0012_Layer-20.jpg.webp",
+      "size": 28996
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0013_Layer-19.jpg.webp",
+      "size": 28614
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0014_Layer-17.jpg.webp",
+      "size": 26708
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0015_Layer-16.jpg.webp",
+      "size": 23798
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0016_Layer-15.jpg.webp",
+      "size": 19202
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0017_Layer-18.jpg.webp",
+      "size": 38282
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0018_Layer-13.jpg.webp",
+      "size": 43650
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0019_Layer-12.jpg.webp",
+      "size": 17636
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0020_Layer-11.jpg.webp",
+      "size": 24296
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0021_Layer-10.jpg.webp",
+      "size": 19982
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0022_Layer-9.jpg.webp",
+      "size": 21922
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0023_Layer-33.jpg.webp",
+      "size": 99332
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0024_Layer-7.jpg.webp",
+      "size": 36110
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0025_Layer-6.jpg.webp",
+      "size": 72388
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0026_Layer-5.jpg.webp",
+      "size": 18122
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0027_Layer-4.jpg.webp",
+      "size": 17312
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0029_Layer-2.jpg.webp",
+      "size": 48782
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_0030_Layer-1.jpg.webp",
+      "size": 13956
+    },
+    {
+      "path": "assets/rj/2021/01/rut-8_facade.jpg.webp",
+      "size": 67386
+    },
+    {
+      "path": "assets/rj/2021/02/1.jpg.webp",
+      "size": 98430
+    },
+    {
+      "path": "assets/rj/2021/02/2.jpg.webp",
+      "size": 104880
+    },
+    {
+      "path": "assets/rj/2021/02/3.jpg.webp",
+      "size": 104550
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.28-PM.jpeg.webp",
+      "size": 30048
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.32-PM-1.jpeg.webp",
+      "size": 19964
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.36-PM-1.jpeg.webp",
+      "size": 32490
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.38-PM-1.jpeg.webp",
+      "size": 35678
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.39-PM.jpeg.webp",
+      "size": 31856
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.40-PM-1.jpeg.webp",
+      "size": 47822
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.40-PM.jpeg.webp",
+      "size": 29110
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.41-PM.jpeg.webp",
+      "size": 20594
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.45.42-PM-1.jpeg.webp",
+      "size": 24752
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-06-at-12.46.56-PM.jpeg.webp",
+      "size": 83394
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.30-AM.jpeg.webp",
+      "size": 19066
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.31-AM.jpeg.webp",
+      "size": 33684
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.32-AM.jpeg.webp",
+      "size": 33128
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.33-AM.jpeg.webp",
+      "size": 34470
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.34-AM.jpeg.webp",
+      "size": 110378
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.36-AM-1.jpeg.webp",
+      "size": 24722
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.36-AM.jpeg.webp",
+      "size": 26064
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.37-AM.jpeg.webp",
+      "size": 28716
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.38-AM-1.jpeg.webp",
+      "size": 18698
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.38-AM.jpeg.webp",
+      "size": 12902
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.39-AM.jpeg.webp",
+      "size": 39050
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.40-AM-1.jpeg.webp",
+      "size": 55248
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.41-AM-1.jpeg.webp",
+      "size": 148296
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.41-AM.jpeg.webp",
+      "size": 36200
+    },
+    {
+      "path": "assets/rj/2021/02/WhatsApp-Image-2021-02-24-at-5.04.42-AM.jpeg.webp",
+      "size": 79838
+    },
+    {
+      "path": "assets/rj/2021/02/home.jpg.webp",
+      "size": 136900
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.52.jpeg.webp",
+      "size": 142472
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.53-1.jpeg.webp",
+      "size": 116192
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.53.jpeg.webp",
+      "size": 90740
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.54-1.jpeg.webp",
+      "size": 68302
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.54-2.jpeg.webp",
+      "size": 77282
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.54.jpeg.webp",
+      "size": 61826
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.55-1.jpeg.webp",
+      "size": 91976
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.55.jpeg.webp",
+      "size": 67224
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.56-1.jpeg.webp",
+      "size": 95812
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.56-2.jpeg.webp",
+      "size": 67192
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.56.jpeg.webp",
+      "size": 55904
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.57-1.jpeg.webp",
+      "size": 53224
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.57.jpeg.webp",
+      "size": 55630
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.58-1.jpeg.webp",
+      "size": 33594
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.58-2.jpeg.webp",
+      "size": 72956
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.58.jpeg.webp",
+      "size": 50142
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.59-1.jpeg.webp",
+      "size": 44792
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.46.59.jpeg.webp",
+      "size": 33928
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.00-1.jpeg.webp",
+      "size": 21526
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.00.jpeg.webp",
+      "size": 83090
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.01-1.jpeg.webp",
+      "size": 62104
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.01-2.jpeg.webp",
+      "size": 98582
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.01.jpeg.webp",
+      "size": 66560
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.02-1.jpeg.webp",
+      "size": 103898
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.02.jpeg.webp",
+      "size": 63482
+    },
+    {
+      "path": "assets/rj/2021/09/WhatsApp-Image-2021-09-29-at-14.47.52.jpeg.webp",
+      "size": 81790
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09828.jpg.webp",
+      "size": 123568
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09834.jpg.webp",
+      "size": 68170
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09840.jpg.webp",
+      "size": 43988
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09843.jpg.webp",
+      "size": 78894
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09849.jpg.webp",
+      "size": 60584
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09852.jpg.webp",
+      "size": 140102
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09855.jpg.webp",
+      "size": 86378
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09858.jpg.webp",
+      "size": 94194
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09861.jpg.webp",
+      "size": 83552
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09864.jpg.webp",
+      "size": 122398
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09867.jpg.webp",
+      "size": 81102
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09870.jpg.webp",
+      "size": 94788
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09873.jpg.webp",
+      "size": 142936
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09876.jpg.webp",
+      "size": 134434
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09879.jpg.webp",
+      "size": 78768
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09882.jpg.webp",
+      "size": 155714
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09885.jpg.webp",
+      "size": 188260
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09888.jpg.webp",
+      "size": 36752
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09891.jpg.webp",
+      "size": 165986
+    },
+    {
+      "path": "assets/rj/2022/03/DSC09894.jpg.webp",
+      "size": 165158
+    },
+    {
+      "path": "assets/slider-1.jpg.webp",
+      "size": 114258
+    },
+    {
+      "path": "bot-738/index.html",
+      "size": 8531
+    },
+    {
+      "path": "bulkheads/index.html",
+      "size": 8210
+    },
+    {
+      "path": "con-9/index.html",
+      "size": 8869
+    },
+    {
+      "path": "contact/index.html",
+      "size": 7280
+    },
+    {
+      "path": "customer-choice/index.html",
+      "size": 4945
+    },
+    {
+      "path": "dab/index.html",
+      "size": 9759
+    },
+    {
+      "path": "detail-of-in-list/index.html",
+      "size": 12111
+    },
+    {
+      "path": "double-storey-homes/index.html",
+      "size": 6719
+    },
+    {
+      "path": "facade/index.html",
+      "size": 6502
+    },
+    {
+      "path": "forest-245/index.html",
+      "size": 10692
+    },
+    {
+      "path": "gallery-single-storey-home/index.html",
+      "size": 9732
+    },
+    {
+      "path": "gallery/index.html",
+      "size": 7208
+    },
+    {
+      "path": "index.html",
+      "size": 17022
+    },
+    {
+      "path": "interactive.js",
+      "size": 3276
+    },
+    {
+      "path": "internal.css",
+      "size": 13193
+    },
+    {
+      "path": "internal.js",
+      "size": 1495
+    },
+    {
+      "path": "kitchens/index.html",
+      "size": 9227
+    },
+    {
+      "path": "man-254/index.html",
+      "size": 9823
+    },
+    {
+      "path": "our-terms-condtions/index.html",
+      "size": 8611
+    },
+    {
+      "path": "projects/index.html",
+      "size": 7302
+    },
+    {
+      "path": "rox-10/index.html",
+      "size": 9070
+    },
+    {
+      "path": "rut-8/index.html",
+      "size": 11165
+    },
+    {
+      "path": "services/index.html",
+      "size": 10797
+    },
+    {
+      "path": "single-storey-homes/index.html",
+      "size": 9288
+    },
+    {
+      "path": "stanhope/index.html",
+      "size": 11876
+    },
+    {
+      "path": "styles.css",
+      "size": 25036
+    },
+    {
+      "path": "tab-16/index.html",
+      "size": 15008
+    },
+    {
+      "path": "wardrobes/index.html",
+      "size": 6682
+    },
+    {
+      "path": "why-rj-developments/index.html",
+      "size": 8280
+    }
+  ]
+}
