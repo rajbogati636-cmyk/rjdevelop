@@ -1,5 +1,5 @@
 {
-  "sha256": "d87d3358f2c07e15859eeda2bde7d134f76960358152942481cf9e3885dda918",
+  "sha256": "b09a478cb7d8a25af036d71a395950b5a8f114ae30ec44c93fa96be397dc5f89",
   "parts": [
     "part-01.bin",
     "part-02.bin",
@@ -1299,7 +1299,7 @@
     },
     {
       "path": "index.html",
-      "size": 17022
+      "size": 17606
     },
     {
       "path": "interactive.js",
@@ -1339,7 +1339,7 @@
     },
     {
       "path": "services/index.html",
-      "size": 10797
+      "size": 11089
     },
     {
       "path": "single-storey-homes/index.html",
